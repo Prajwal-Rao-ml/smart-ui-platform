@@ -1,0 +1,25 @@
+{
+  "widgets": [
+    {
+      "type": "stats",
+      "id": "yiC3eF_ASP8"
+    },
+    {
+      "type": "stats",
+      "id": "aJ0ySlqk7Ys"
+    },
+    {
+      "type": "stats",
+      "id": "-ZEUXQVeBwY"
+    },
+    {
+      "type": "stats",
+      "id": "bUwf41Rwy-A"
+    },
+    {
+      "type": "stats",
+      "id": "yire4IVFv1o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
